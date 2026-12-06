@@ -1,4 +1,20 @@
 references:
+  - id: junkka2026b
+    title: "Heterogeneity in childhood residential trajectories and potentially avoidable hospitalisations in adulthood"
+    author:
+    - family: Lekstyte
+      given: J.
+    - family: Vidal
+      given: S.
+    - family: Junkka
+      given: J.
+    article-journal: true
+    type: "article-journal"
+    doi: "10.1016/j.ssmph.2026.102001"
+    container-title: SSM - Population Health
+    issued: 2026
+    volume: 36
+    article-number: 102001
   - id: junkka2026a
     title: "A demographic and socio-economic portrait of one-person households in Sweden during the 1930s"
     author:
