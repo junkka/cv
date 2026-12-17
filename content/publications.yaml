@@ -1,4 +1,25 @@
 references:
+  - id: junkka2026c
+    title: "A longitudinal study of the association between disability and survival in Swedish populations from the 1800s to the 2000s"
+    author:
+    - family: Junkka
+      given: J.
+    - family: Namatovu
+      given: F.
+    - family: Häggström Gunfridsson
+      given: E.
+    - family: Karhina
+      given: K.
+    - family: Vikström
+      given: L.
+    article-journal: true
+    type: "article-journal"
+    doi: "10.1080/16549716.2026.2776970"
+    container-title: Global Health Action
+    issued: 2026
+    volume: 19
+    issue: 1
+    article-number: 2776970
   - id: junkka2026b
     title: "Heterogeneity in childhood residential trajectories and potentially avoidable hospitalisations in adulthood"
     author:
@@ -216,24 +237,6 @@ references:
     URL: "http://urn.kb.se/resolve?urn=urn%3Anbn%3Ase%3Aumu%3Adiva-186973"
     container-title: CEDAR working papers 
     volume: 19
-    issued: 2021
-  - id: junkka2021d
-    title: "A longitudinal study of how disability affects mortality in Swedish Populations from the 1800s, 1900s and 2000s"
-    author: 
-    - family: Vikström
-      given: L.
-    - family: Junkka
-      given: J.
-    - family: Famatovu
-      given: N.
-    - family: Lundevaller
-      given: E.
-    article-journal: false
-    working-paper: true
-    type: "article-journal"
-    URL: "http://urn.kb.se/resolve?urn=urn%3Anbn%3Ase%3Aumu%3Adiva-186866"
-    container-title: CEDAR working papers 
-    volume: 18
     issued: 2021
   - id: junkka2021a
     title: "Socioeconomic disparities in climate vulnerability: neonatal mortality in northern Sweden, 1880–1950"

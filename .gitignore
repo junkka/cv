@@ -2,3 +2,15 @@ output/
 deploy.sh
 .Rhistory
 .Rproj.user
+
+# R session
+.RData
+.Ruserdata
+
+# LaTeX / rmarkdown build leftovers
+*.log
+*.aux
+*.out
+*.knit.md
+cv.tex
+cv_files/
